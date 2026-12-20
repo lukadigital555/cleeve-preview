@@ -1621,3 +1621,10 @@ body.cb-open { overflow: hidden; }
   .ftr24--5.m3 .fq { height: 46px; font-size: 14px; }
   .ftr24--5.m3 .f-accs { margin-top: 0; }
 }
+
+/* mobile: show the full "Find out more →" on the service cards, as on desktop */
+@media (max-width: 640px) {
+  .ic-more { font-size: 14px; gap: 8px; align-self: flex-start; margin-top: 14px; padding-top: 0; }
+  .ic-more .icon { font-size: 16px; }
+  .ic-card--round .ic-more { justify-content: center; align-self: center; }
+}
